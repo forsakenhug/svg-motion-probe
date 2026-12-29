@@ -1,0 +1,1 @@
+{"name":"svg-motion-probe","private":true,"type":"module","scripts":{"test":"node --test"},"devDependencies":{"playwright":"1.65.1"}}
